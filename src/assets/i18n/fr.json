@@ -11,7 +11,8 @@
       "height": "Hauteur",
       "height.from-address": "Adresse vers hauteur",
       "height.from-coordinates": "Coordonnées vers hauteur",
-      "guide": "Guide"
+      "guide": "Guide",
+      "accessibility-statement": "Accessibilité"
     },
     "footer": "swisstopo Toolbox pour le traitement des adresses et des coordonnées"
   },
