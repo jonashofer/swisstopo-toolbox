@@ -28,7 +28,6 @@ export class AppComponent {
   ) {
     masterConfig.header.isSmall = true;
     masterConfig.homePageRoute = '/address-to-coordinate';
-    masterConfig.footer.isCustom = true;
 
     interceptorConfig.api.spinner = false;
     interceptorConfig.api.notification.severity = ObENotificationType.WARNING;
@@ -38,7 +37,7 @@ export class AppComponent {
     this.title = translate.instant('layout.title');
 
     const nav = router.config
-      .filter(r => !!r.path)
+      .filter(r => !!r.path && r.path !== 'accessibility-statement')
       .map(
         r =>
           ({
