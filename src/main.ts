@@ -1,6 +1,6 @@
 import { enableProdMode, importProvidersFrom, provideZoneChangeDetection } from '@angular/core';
 import { bootstrapApplication } from '@angular/platform-browser';
-import { provideRouter } from '@angular/router';
+import { provideRouter, withHashLocation } from '@angular/router';
 import { HTTP_INTERCEPTORS, provideHttpClient, withInterceptorsFromDi } from '@angular/common/http';
 import { AppComponent } from './app/app.component';
 import { AppRoutes } from './app/app-routing.module';
@@ -17,7 +17,7 @@ bootstrapApplication(AppComponent, {
     provideZoneChangeDetection(),
     importProvidersFrom(SharedStandaloneModule),
     provideHttpClient(withInterceptorsFromDi()),
-    provideRouter(AppRoutes),
+    provideRouter(AppRoutes, withHashLocation()),
     provideObliqueConfiguration({
       accessibilityStatement: {
         createdOn: new Date('2026-11-19'),
