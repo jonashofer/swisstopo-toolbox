@@ -38,8 +38,8 @@
     "@eslint/js": "^10.0.1",
     "@types/file-saver": "^2.0.7",
     "angular-eslint": "^22.8.0",
-    "eslint": "^10.15.0",
-    "prettier": "^3.5.3",
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.3",
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.73.0"
   },
